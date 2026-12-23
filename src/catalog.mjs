@@ -19,6 +19,7 @@ export function checkCatalog(catalog) {
     for (const need of needs) {
       if (!names.has(need.service)) throw new Error(`${name} needs unknown service ${need.service}`);
       if (!['live', 'planned'].includes(need.status)) throw new Error(`${name} has an unknown status for ${need.service}`);
+      if (!Number.isInteger(need.timeoutMs) || need.timeoutMs < 100 || need.timeoutMs > 10000) throw new Error(`${name} needs a time limit for ${need.service}`);
     }
   }
   startOrder(catalog);
