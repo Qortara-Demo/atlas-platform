@@ -12,6 +12,7 @@ npm test
 |---|---|
 | Strict JSON requests and safe responses | `src/http.mjs` |
 | Which service needs which, and on what port | `contracts/services.json`, checked by `src/catalog.mjs` |
+| One test workflow for every service | `.github/workflows/node-qualification.yml` |
 
 The other repositories: [atlas-storefront](https://github.com/Qortara-Demo/atlas-storefront), [atlas-commerce-api](https://github.com/Qortara-Demo/atlas-commerce-api), [atlas-payments](https://github.com/Qortara-Demo/atlas-payments) and [atlas-fulfillment](https://github.com/Qortara-Demo/atlas-fulfillment).
 
