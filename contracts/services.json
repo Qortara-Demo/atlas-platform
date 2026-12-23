@@ -10,22 +10,22 @@
       "name": "atlas-storefront",
       "port": 4200,
       "needs": [
-        { "service": "atlas-commerce-api", "for": "catalog and quotes", "status": "live" }
+        { "service": "atlas-commerce-api", "for": "catalog and quotes", "timeoutMs": 3000, "status": "live" }
       ]
     },
     {
       "name": "atlas-payments",
       "port": 4300,
       "needs": [
-        { "service": "atlas-commerce-api", "for": "order ids and totals", "status": "planned" }
+        { "service": "atlas-commerce-api", "for": "order ids and totals", "timeoutMs": 3000, "status": "planned" }
       ]
     },
     {
       "name": "atlas-fulfillment",
       "port": 4400,
       "needs": [
-        { "service": "atlas-commerce-api", "for": "confirmed orders", "status": "planned" },
-        { "service": "atlas-payments", "for": "captured payments", "status": "planned" }
+        { "service": "atlas-commerce-api", "for": "confirmed orders", "timeoutMs": 5000, "status": "planned" },
+        { "service": "atlas-payments", "for": "captured payments", "timeoutMs": 3000, "status": "planned" }
       ]
     }
   ]
